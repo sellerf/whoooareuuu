@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <filter id="glow" x="18%" y="14%" width="64%" height="72%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="#08090b"/>
+  <path d="M128 48 55 197h146L128 48Z" stroke="#f3f3f3" stroke-width="7" stroke-linejoin="round" filter="url(#glow)"/>
+</svg>
